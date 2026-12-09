@@ -9,6 +9,7 @@ My technical toolkit includes SQL, Snowflake, Power BI, Excel, Python, SAP, and 
 I enjoy solving complex business problems by connecting technology, data, and business needs.
 
 **Experience**
+
 Technology Business Analyst @ Morgan Stanley
 
 Sep 2026 - Present 
