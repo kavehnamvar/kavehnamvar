@@ -6,7 +6,7 @@ Currently supporting technology cost transparency and financial analysis at Morg
 
 My technical toolkit includes SQL, Snowflake, Power BI, Excel, Python, SAP, and data modelling.
 
-I enjoy solving complex business problems by connecting technology, data, and business needs.
+I enjoy solving complex business problems by connecting data, technology, and business needs.
 
 **Experience**
 
